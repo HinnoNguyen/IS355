@@ -12,6 +12,7 @@
 ## BẢNG MỤC LỤC
 * [ Giới thiệu môn học](#gioithieumonhoc)
 * [ Giảng viên hướng dẫn](#giangvien)
+* [ Bài giảng](#baigiang)
 * [ Bài tập thực hành](#baitapthuchanh)
 * [ Bài tập lý thuyết](#baitaplythuyet)
 * [ Bài tập đồ án](#doan)
@@ -28,6 +29,21 @@
 ## GIẢNG VIÊN HƯỚNG DẪN
 <a name="giangvien"></a>
 * ThS. **Hà Lê Hoài Trung** - *trunghlh@uit.edu.vn*
+
+
+## BÀI GIẢNG
+<a name="baigiang"></a>
+
+| Chương | Nội dung |
+|:------:|:---------|
+| 1 | [Tổng quan về Blockchain](./LT/B1_TongQuanBlockChain.pdf) |
+| 2 | [Cơ chế Bitcoin](./LT/B2_CoCheBitcoin_01.pdf) |
+| 3 | [Các giao thức đồng thuận](./LT/B3_CacGiaoThucDongThuan_01.pdf) |
+| 4 | [Ethereum – Các ứng dụng phi tập trung](./LT/B4_Ethereum_CacUngDungPhiTapTrung.pdf) |
+| 5 | [DeFi – Tài chính phi tập trung](./LT/B5_TaiChinhPhiTapTrung_DeFi_01.pdf) |
+| — | [Ôn tập](./LT/OnTap2025_01.pdf) |
+
+- [Đường dẫn tới thư mục](./LT)
 
 
 ## BÀI TẬP THỰC HÀNH
