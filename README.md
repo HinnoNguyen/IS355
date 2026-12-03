@@ -27,7 +27,7 @@
 
 ## GIẢNG VIÊN HƯỚNG DẪN
 <a name="giangvien"></a>
-* *(cập nhật tên giảng viên)*
+* ThS. **Hà Lê Hoài Trung** - *trunghlh@uit.edu.vn*
 
 
 ## BÀI TẬP THỰC HÀNH
