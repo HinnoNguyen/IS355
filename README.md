@@ -65,7 +65,6 @@ Môi trường: Windows, Python 3.12, [Ape Framework](https://apeworx.io/) 0.8, 
 ## BÀI TẬP LÝ THUYẾT
 <a name="baitaplythuyet"></a>
 
-- [Bài tập AMM](./LT/BT/BT%20AMM.docx)
 - [Đường dẫn tới thư mục](./LT/BT)
 
 
